@@ -16,6 +16,9 @@ export const SCHULFORMEN = { HS: 'Hauptschule', RS: 'Realschule', GY: 'Gymnasium
 const ALLE = ['HS', 'RS', 'GY'];
 
 export const MODELLE = {
+  bindungskraefte: { name: 'Bindungskräfte: Elektronenpaarbindung und zwischenmolekulare Kräfte', generator: 'kraefte', fach: 'Chemie', jahrgang: [8, 9, 10], thema: 'Chemische Bindung', schulform: ALLE,
+    schlagworte: ['Elektronenpaarbindung', 'Atombindung', 'kovalente Bindung', 'Kugelwolkenmodell', 'Wassermolekül', 'Elektronegativität', 'Dipol', 'Partialladung', 'Van-der-Waals-Kräfte', 'Dipol-Dipol-Kräfte', 'Wasserstoffbrücken', 'zwischenmolekulare Kräfte', 'Siedetemperatur', 'Bindungsenergie'],
+    kurz: 'Generator: Wassermolekül entsteht im Kugelwolkenmodell (Kräfte, Energiekurve, Dipol), animierte Van-der-Waals-Kräfte, simulierte HCl-Dipole, Wasserstoffbrücken mit Wärme, Stärkevergleich.' },
   regenwald: { name: 'Tropischer Regenwald: Stockwerke', generator: 'regenwald', fach: ['Erdkunde', 'Biologie'], jahrgang: [7, 8], thema: 'Tropischer Regenwald', schulform: ALLE,
     schlagworte: ['Regenwald', 'Tropen', 'Stockwerkbau', 'Urwaldriesen', 'Kronendach', 'Strauchschicht', 'Krautschicht', 'Brettwurzeln', 'Lianen', 'Epiphyten', 'Licht', 'Nährstoffkreislauf', 'Humus', 'Latosol', 'Brandrodung'],
     kurz: 'Generator: Regenwald im Schnitt mit fünf Stockwerken bis 60 m (maßstäblich), Lichtabnahme, Tieren, Lianen, Epiphyten, Brettwurzeln und nährstoffarmem Boden.' },
