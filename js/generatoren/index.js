@@ -32,4 +32,5 @@ export const GENERATOREN = {
   codierung: () => import('./codierung.js'),
   regenwald: () => import('./regenwald.js'),
   kraefte: () => import('./kraefte.js'),
+  gestein: () => import('./gestein.js'),
 };

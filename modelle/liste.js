@@ -16,6 +16,9 @@ export const SCHULFORMEN = { HS: 'Hauptschule', RS: 'Realschule', GY: 'Gymnasium
 const ALLE = ['HS', 'RS', 'GY'];
 
 export const MODELLE = {
+  gesteinskreislauf: { name: 'Gesteinskreislauf', generator: 'gestein', fach: 'Erdkunde', jahrgang: [5, 6], thema: 'Gesteine und Gesteinskreislauf', schulform: ALLE,
+    schlagworte: ['Gesteinskreislauf', 'Verwitterung', 'Abtragung', 'Transport', 'Ablagerung', 'Sediment', 'Verfestigung', 'Metamorphose', 'Magma', 'Erstarrung', 'Hebung', 'Granit', 'Basalt', 'Sandstein', 'Kalkstein', 'Gneis', 'Marmor', 'Tiefengestein', 'Ergussgestein', 'Fossilien'],
+    kurz: 'Generator: Blockbild Gebirge – Fluss – Meer – Tiefe mit den acht Vorgängen und der Reise eines Steinchens, Kreislauf-Schema mit Gesteinsproben, sechs Gesteine im Vergleich.' },
   bindungskraefte: { name: 'Bindungskräfte: Elektronenpaarbindung und zwischenmolekulare Kräfte', generator: 'kraefte', fach: 'Chemie', jahrgang: [8, 9, 10], thema: 'Chemische Bindung', schulform: ALLE,
     schlagworte: ['Elektronenpaarbindung', 'Atombindung', 'kovalente Bindung', 'Kugelwolkenmodell', 'Wassermolekül', 'Elektronegativität', 'Dipol', 'Partialladung', 'Van-der-Waals-Kräfte', 'Dipol-Dipol-Kräfte', 'Wasserstoffbrücken', 'zwischenmolekulare Kräfte', 'Siedetemperatur', 'Bindungsenergie'],
     kurz: 'Generator: Wassermolekül entsteht im Kugelwolkenmodell (Kräfte, Energiekurve, Dipol), animierte Van-der-Waals-Kräfte, simulierte HCl-Dipole, Wasserstoffbrücken mit Wärme, Stärkevergleich.' },

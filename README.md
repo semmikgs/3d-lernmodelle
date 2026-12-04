@@ -109,3 +109,10 @@ Hinweis: Die Gastseiten (Tafel, Viewer) setzen die Position des Generator-Objekt
 - **Wasserstoffbrücken** – ein Wassermolekül mit vier tetraedrischen Nachbarn (Ausschnitt aus dem Eis). Die Brücken sind als Punktreihen dargestellt; bei „Wärme“ brechen sie und bilden sich neu.
 - **Stärke im Vergleich** – logarithmische Balken mit Bereichen, Beispielen und Siedetemperaturen.
 - URL: `&v=bildung|vdw|dipol|hbr|vergleich&s=1–4`
+
+### Gesteinskreislauf (Generator `gestein`, Erdkunde 5/6)
+- **Landschaft**: Blockbild mit Gebirge, Fluss, Vulkan, Meer und Untergrund. Zu sehen sind der Gneis unter dem Gebirge, ein Granit-Pluton, ein durch Hebung freigelegter Granit, Basalt-Lavadecken, Sedimentschichten, eine metamorphe Zone und Magma. Acht Vorgänge sind als farbige Pfeile dargestellt (blau: Verwitterung, Transport, Ablagerung · braun: Verfestigung · lila: Metamorphose · rot: Aufschmelzen · orange: Aufstieg und Erstarrung · türkis: Hebung).
+- Eine Station (1–8) lässt sich auswählen: Der passende Pfeil wird hervorgehoben, das Steinchen steht an dieser Stelle und mit Beschriftung erscheint ein Erklärtext. Mit Bewegung reist das Steinchen durch den ganzen Kreislauf; dazu fließt der Fluss, Schwebstoffe sinken ab, der Vulkan raucht und das Magma glüht.
+- **Schema**: fünf Stationen mit Gesteinsproben, großer Kreislauf und zwei Abkürzungen, Lichtpunkte auf den Pfeilen.
+- **Gesteine**: Granit, Basalt, Sandstein, Kalkstein (mit Ammoniten), Gneis und Marmor. Die Oberflächen werden pro Bildpunkt berechnet. Pfeile zeigen Granit → Gneis und Kalkstein → Marmor.
+- URL: `&v=landschaft|schema|gesteine&s=0–8`
