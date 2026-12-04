@@ -116,3 +116,12 @@ Hinweis: Die Gastseiten (Tafel, Viewer) setzen die Position des Generator-Objekt
 - **Schema**: fünf Stationen mit Gesteinsproben, großer Kreislauf und zwei Abkürzungen, Lichtpunkte auf den Pfeilen.
 - **Gesteine**: Granit, Basalt, Sandstein, Kalkstein (mit Ammoniten), Gneis und Marmor. Die Oberflächen werden pro Bildpunkt berechnet. Pfeile zeigen Granit → Gneis und Kalkstein → Marmor.
 - URL: `&v=landschaft|schema|gesteine&s=0–8`
+
+### Körper und Netze (Generator `netze`, Mathematik 5–10)
+- Würfel, Quader, drei- und sechsseitiges Prisma, quadratische Pyramide, Zylinder und Kegel. Die Maße sind in cm einstellbar (a, b, c, h, r).
+- Das Netz liegt auf Karopapier (1 Kästchen = 1 cm) und faltet sich an den Kanten zum Körper. Grund- und Deckfläche sind blau, Seiten- und Mantelflächen orange.
+- Beim Zylinder rollt sich der Mantel auf, dann klappen die Kreise an und der Körper stellt sich auf. Beim Kegel rollt sich der Kreisausschnitt zum Mantel.
+- Zustand wählbar (Netz, halb gefaltet, Körper) oder mit Bewegung als Schleife. Mit Beschriftung erscheinen Flächennamen und Maße.
+- In der Info stehen Ecken, Kanten und Flächen sowie Oberfläche und Volumen mit den eingestellten Werten.
+- **Die 11 Würfelnetze** und drei Figuren, die kein Würfelnetz sind. Bei diesen werden die doppelt liegenden Flächen rot, und die offene Seite dreht sich nach oben.
+- URL: `&v=koerper|wuerfelnetze&k=wuerfel|quader|prisma3|prisma6|pyramide|zylinder|kegel&z=netz|halb|koerper&a=&b=&c=&h=&r=&n=1–14`

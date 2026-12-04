@@ -16,6 +16,9 @@ export const SCHULFORMEN = { HS: 'Hauptschule', RS: 'Realschule', GY: 'Gymnasium
 const ALLE = ['HS', 'RS', 'GY'];
 
 export const MODELLE = {
+  koerpernetze: { name: 'Körper und Netze', generator: 'netze', fach: 'Mathematik', jahrgang: [5, 6, 7, 8, 9, 10], thema: 'Körper', schulform: ALLE,
+    schlagworte: ['Körper', 'Netz', 'Würfelnetz', 'Würfel', 'Quader', 'Prisma', 'Pyramide', 'Zylinder', 'Kegel', 'Oberfläche', 'Volumen', 'Mantel', 'Grundfläche', 'Kreisausschnitt', 'Karopapier'],
+    kurz: 'Generator: Würfel, Quader, Prismen, Pyramide, Zylinder und Kegel mit einstellbaren Maßen – das Netz auf Karopapier faltet sich zum Körper; dazu die 11 Würfelnetze.' },
   gesteinskreislauf: { name: 'Gesteinskreislauf', generator: 'gestein', fach: 'Erdkunde', jahrgang: [5, 6], thema: 'Gesteine und Gesteinskreislauf', schulform: ALLE,
     schlagworte: ['Gesteinskreislauf', 'Verwitterung', 'Abtragung', 'Transport', 'Ablagerung', 'Sediment', 'Verfestigung', 'Metamorphose', 'Magma', 'Erstarrung', 'Hebung', 'Granit', 'Basalt', 'Sandstein', 'Kalkstein', 'Gneis', 'Marmor', 'Tiefengestein', 'Ergussgestein', 'Fossilien'],
     kurz: 'Generator: Blockbild Gebirge – Fluss – Meer – Tiefe mit den acht Vorgängen und der Reise eines Steinchens, Kreislauf-Schema mit Gesteinsproben, sechs Gesteine im Vergleich.' },
